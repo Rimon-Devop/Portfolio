@@ -203,9 +203,13 @@ form .btn{justify-content:center}
 #out pre{white-space:pre-wrap;font:14px/1.6 Inter,sans-serif;margin:0 0 12px;color:var(--ink)}
 #out a{color:var(--acc)}
 /* whatsapp */
-.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;border:0;display:grid;place-items:center;box-shadow:0 10px 30px #0008;color:#fff;cursor:pointer}
-.wapop{position:fixed;right:20px;bottom:90px;z-index:30;width:min(320px,calc(100vw - 40px));background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px #000a;display:none}
+.wa{position:fixed;left:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;border:0;display:grid;place-items:center;box-shadow:0 10px 30px #0008;color:#fff;cursor:pointer}
+.wapop{position:fixed;left:20px;bottom:90px;z-index:30;width:min(320px,calc(100vw - 40px));background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px #000a;display:none}
 .wapop.open{display:block}
+.totop{position:fixed;right:20px;bottom:20px;z-index:30;width:50px;height:50px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--acc);display:grid;place-items:center;box-shadow:0 10px 30px #0008;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s,border-color .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{border-color:var(--acc)}
+.totop:focus-visible,.wa:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .wapop .hd{background:#075e54;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
 .wapop .hd b{font:600 16px Outfit,sans-serif}
 .wapop .hd button{background:none;border:0;color:#fff;font-size:22px;width:44px;height:44px;margin:-10px -12px -10px 0;cursor:pointer}
@@ -546,6 +550,9 @@ pre.code{font-size:12px}.foot{grid-template-columns:minmax(0,1fr)}}
   <p class="bub">Hi, I'm Rimon. Tell me about your business or project and I'll get back to you on WhatsApp.</p>
   <a class="btn go" href="https://wa.me/message/OX3S7EWRU7KLK1" target="_blank" rel="noopener">Start chat</a>
 </div>
+<button class="totop" id="totop" type="button" aria-label="Back to top">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
 <button class="wa" id="wa" type="button" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="wapop">
   <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-3.3-1.1-5.4-4.3-5.6-4.5-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>
 </button>
@@ -684,6 +691,10 @@ pre.code{font-size:12px}.foot{grid-template-columns:minmax(0,1fr)}}
   document.getElementById("yr").textContent = new Date().getFullYear();
 
   // WhatsApp chat button
+  const toTop = document.getElementById("totop");
+  const onScroll = () => toTop.classList.toggle("show", scrollY > 600);
+  addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  toTop.addEventListener("click", () => scrollTo({top:0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}));
   const wa = document.getElementById("wa"), pop = document.getElementById("wapop");
   const toggle = on => { pop.classList.toggle("open", on); wa.setAttribute("aria-expanded", on); };
   wa.addEventListener("click", () => toggle(!pop.classList.contains("open")));
