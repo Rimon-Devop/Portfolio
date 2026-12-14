@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimon Sikder Portfolio</title>
+<meta name="claude:search" content="The portfolio website of Noor Sikder Rimon, an independent web and digital solutions specialist based in Bangladesh. It shows anonymized commercial website work grouped by industry, a searchable project directory, a smile visualization application, services, independent creative projects, technical capabilities, a professional timeline and a contact form that opens WhatsApp or email. Dark green-black design with mint accents, photographic project images and browser-window mock-ups.">
+<meta name="description" content="Noor Sikder Rimon: independent Web & Digital Solutions Specialist in Bangladesh. Websites, e-commerce platforms and practical digital solutions for businesses in Bangladesh and internationally.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+/* VOICE  calm, professional, business-first; a little glow from the template
+   IDEA   the specialist's workbench: a project plan in the editor, real project photography in browser frames
+   PICTURE hero editor + preview window; industry cards with photographic banners; workflow diagram for the app
+   COLOUR deep green-black ground, mint accent, warm sand support, soft white ink
+   TYPE   Outfit display + Inter text, JetBrains Mono only inside the editor
+   LAYOUT laptop: copy left, editor right, then full-width bands; phone: stacked title, picture, buttons */
+:root{color-scheme:dark;--bg:#07110f;--bg2:#0b1916;--card:#10201c;--line:#1f3631;--ink:#e9f2ef;--mute:#9fb5ae;--acc:#3ee6b4;--acc2:#f2c98b;--accInk:#04231a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:21px}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px)}
+.alt{background:var(--bg2)}
+.kicker{color:var(--acc);font-weight:600;font-size:14px;letter-spacing:.04em;margin-bottom:12px}
+.lead{color:var(--mute);font-size:17px;max-width:64ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--acc);transition:transform .15s,background .15s;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--acc);color:var(--accInk)}
+.btn.ghost{color:var(--ink);border-color:#3b5751;background:transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost:hover{background:#ffffff10}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
+.head .lead{margin:0;max-width:48ch}
+.bar{display:flex;align-items:center;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2c4540;flex:none}
+.bar i:first-child{background:#ff6b6b}.bar i:nth-child(2){background:#f2c98b}.bar i:nth-child(3){background:#3ee6b4}
+.bar span{margin-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:#07110fd9;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px Outfit,sans-serif;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--acc);color:var(--accInk);font-size:16px;letter-spacing:0}
+.links{display:flex;gap:24px;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.links a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}
+.links a:hover{color:var(--ink)}
+.menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:44px;height:44px;font-size:20px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;background:radial-gradient(60% 70% at 80% 30%,#14463a66,transparent 70%)}
+.hero h1{font-size:clamp(38px,5.2vw,62px)}
+.hero .lead+.lead{margin-top:12px}
+.avail{display:flex;align-items:center;gap:10px;margin-top:22px;color:var(--mute);font-size:15px}
+.avail i{width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px #3ee6b42a;flex:none}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.stage{position:relative;padding:24px 0 40px}
+.editor{background:#0c1714;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px #0008;overflow:hidden}
+pre.code{margin:0;padding:18px 20px 26px;font:13.5px/1.75 'JetBrains Mono',monospace;color:#cfe3dc;overflow-x:auto}
+.k{color:#ff8fb1}.f{color:var(--acc)}.s{color:var(--acc2)}.c{color:#5f7d75}
+.caret{display:inline-block;width:8px;height:16px;background:var(--acc);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.preview{position:absolute;right:-10px;bottom:0;width:46%;background:#f4f7f6;border-radius:12px;box-shadow:0 24px 50px #000a;overflow:hidden}
+.preview .bar{border-color:#dde5e2;padding:8px 10px}
+.preview .bar i{width:8px;height:8px}
+.preview img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 14px 30px #0007;animation:float 5s ease-in-out infinite}
+.chip strong{font:700 22px Outfit,sans-serif;color:var(--acc)}
+.chip.a{top:0;right:6%}
+.chip.b{left:-14px;bottom:18px;animation-delay:-2.5s}
+.chip.b i{width:22px;height:22px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:var(--accInk);font-style:normal;font-weight:700}
+@keyframes float{50%{transform:translateY(-8px)}}
+/* indicators */
+.stats{background:var(--acc);color:var(--accInk);padding:30px max(5vw,16px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.stat{text-align:center;padding:6px 12px}
+.stat+.stat{border-left:1px solid #04231a33}
+.stat strong{display:block;font:700 clamp(22px,2.6vw,34px)/1.1 Outfit,sans-serif;text-wrap:balance}
+.stat span{display:block;font-weight:600;font-size:14px;margin-top:6px}
+/* credibility */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.why .lead+.lead{margin-top:12px}
+.resp{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,32px)}
+.resp h3{font-size:19px;margin-bottom:16px}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;list-style:none;padding:0;margin:0}
+.checks li{display:flex;gap:10px;font-size:15px;color:var(--ink)}
+.checks li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:#3ee6b422;color:var(--acc);display:grid;place-items:center;font-size:12px;font-weight:700}
+/* industries */
+.note{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-top:14px}
+.note svg{width:16px;height:16px;stroke:var(--acc);fill:none;stroke-width:2}
+.ind{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.icard{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.icard .shot{margin:16px 16px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.icard .shot .bar{background:#0c1714}
+.icard .shot img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
+.icard .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.icard .no{font:600 14px Outfit,sans-serif;color:var(--acc2)}
+.icard h3{font-size:24px}
+.icard p{color:var(--mute);font-size:15px}
+.icard ul.cap{margin:0;padding-left:18px;color:var(--mute);font-size:14.5px;columns:2;column-gap:22px}
+.icard ul.cap li{break-inside:avoid;margin-bottom:4px}
+.icard .tags{margin-top:auto;padding-top:6px}
+/* directory */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.fbtn{font:500 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer;white-space:nowrap}
+.fbtn b{color:var(--acc2);font-weight:600;margin-left:6px}
+.fbtn[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--accInk)}
+.fbtn[aria-pressed=true] b{color:var(--accInk)}
+#q{margin-left:auto;width:min(100%,260px);min-height:44px;border-radius:999px;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid #2b4741;padding:10px 16px}
+.dir{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dcard img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;background:var(--bg)}
+.dcard .tx{padding:12px 16px 14px}
+.dcard strong{display:block;font-weight:600;font-size:15.5px}
+.dcard small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;margin-top:8px;border:1px solid var(--line);color:var(--mute)}
+.badge.ar{border-color:#5b4a2e;color:var(--acc2)}
+.badge.rc{border-color:#1d6b57;color:var(--acc)}
+.none{color:var(--mute);padding:20px 0}
+.cnt{color:var(--mute);font-size:14px;margin-top:16px}
+/* product */
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:start}
+.cls{display:inline-block;font-size:13px;color:var(--acc2);border:1px solid #5b4a2e;border-radius:99px;padding:4px 12px;margin-bottom:14px}
+.prod h3{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+.prod .txt p{color:var(--mute)}
+.prod h4{font:600 16px Outfit,sans-serif;margin:22px 0 10px}
+.prod .checks{grid-template-columns:minmax(0,1fr)}
+.fine{font-size:13px;color:var(--mute);margin-top:18px;max-width:60ch}
+.flow{background:#0c1714;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px #0008}
+.steps3{list-style:none;margin:0;padding:22px;display:grid;gap:14px}
+.steps3 li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps3 li+li{position:relative}
+.steps3 li+li::before{content:"";position:absolute;left:41px;top:-15px;height:14px;border-left:2px dashed #3b5751}
+.steps3 .ic{width:52px;height:52px;border-radius:14px;background:#3ee6b41a;display:grid;place-items:center}
+.steps3 .ic svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.steps3 b{font:600 16px Outfit,sans-serif;display:block}
+.steps3 span{font-size:14px;color:var(--mute)}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--acc);transform:translateY(-4px)}
+.card svg{width:44px;height:44px;padding:10px;border-radius:12px;background:#3ee6b41f;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--mute);font-size:15px}
+/* independent */
+.indep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.pcard img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-bottom:1px solid var(--line)}
+.pcard .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pcard .cl{font-size:13px;color:var(--acc2)}
+.pcard h3{font-size:24px}
+.pcard p{color:var(--mute);font-size:15px}
+.pcard .go{margin-top:auto;align-self:flex-start}
+@media(min-width:961px){.indep .pcard:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.indep .pcard:last-child:nth-child(odd) img{width:50%;border-bottom:0;border-right:1px solid var(--line)}}
+/* capabilities */
+.capg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.capg div{border-top:2px solid var(--acc);padding-top:14px}
+.capg h3{font-size:18px;margin-bottom:10px}
+.capg ul{margin:0;padding:0;list-style:none;color:var(--mute);font-size:15px;display:grid;gap:6px}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:12px;margin-top:40px}
+.logos div{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border-radius:14px;background:#ffffff06;border:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+.logos i{font-size:34px;color:#cfe3dc}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:start}
+.about .lead+.lead{margin-top:12px}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line);display:grid;gap:26px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-34px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl b{display:block;font:600 15px Outfit,sans-serif;color:var(--acc2)}
+.tl h3{font-size:19px;margin:4px 0 6px}
+.tl p{color:var(--mute);font-size:15px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s;list-style:none;padding:0}
+.steps li{padding:26px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:"Step " counter(s);display:block;color:var(--acc2);font-weight:600;font-size:14px;margin-bottom:10px}
+.steps p{color:var(--mute);font-size:15px;margin-top:8px}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px);align-items:start}
+.info{display:grid;gap:18px;margin-top:30px;padding-top:28px;border-top:1px solid var(--line)}
+.info a,.info div{display:flex;gap:14px;align-items:center;text-decoration:none}
+.info svg{flex:none;width:44px;height:44px;padding:11px;border-radius:50%;background:var(--acc);stroke:var(--accInk);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.info strong{display:block;font-size:15px}
+.info span{color:var(--mute);font-size:15px;overflow-wrap:anywhere}
+.info a:hover span{color:var(--acc)}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,38px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+form h3{grid-column:1/-1;font-size:28px}
+label{display:grid;gap:7px;font-weight:600;font-size:14px}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid #2b4741;border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc)}
+form .btn{justify-content:center}
+.btn.wab{background:#25d366;border-color:#25d366;color:#04231a}
+#msg{grid-column:1/-1;font-size:14px;color:var(--acc);min-height:1em}
+#out{grid-column:1/-1;display:none;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
+#out pre{white-space:pre-wrap;font:14px/1.6 Inter,sans-serif;margin:0 0 12px;color:var(--ink)}
+#out a{color:var(--acc)}
+/* whatsapp */
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;border:0;display:grid;place-items:center;box-shadow:0 10px 30px #0008;color:#fff;cursor:pointer}
+.wapop{position:fixed;right:20px;bottom:90px;z-index:30;width:min(320px,calc(100vw - 40px));background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px #000a;display:none}
+.wapop.open{display:block}
+.wapop .hd{background:#075e54;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.wapop .hd b{font:600 16px Outfit,sans-serif}
+.wapop .hd button{background:none;border:0;color:#fff;font-size:22px;width:44px;height:44px;margin:-10px -12px -10px 0;cursor:pointer}
+.wapop .bub{margin:16px;background:var(--bg);border:1px solid var(--line);border-radius:4px 14px 14px 14px;padding:12px 14px;font-size:15px}
+.wapop .go{display:flex;justify-content:center;margin:0 16px 16px;background:#25d366;border-color:#25d366;color:#04231a}
+/* footer */
+footer{border-top:1px solid var(--line);padding:56px max(5vw,16px) 28px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot p{color:var(--mute);font-size:15px;margin-top:14px;max-width:42ch}
+.foot h4{margin:0 0 14px;font:600 16px Outfit,sans-serif}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot ul a{color:var(--mute);text-decoration:none;font-size:15px}
+.foot ul a:hover{color:var(--acc)}
+.copy{max-width:1240px;margin:44px auto 0;padding-top:22px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:1100px){.links{gap:16px}.links a{font-size:14px}}
+@media(max-width:1000px){.grid3,.steps,.capg{grid-template-columns:repeat(2,minmax(0,1fr))}.dir{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .wrap{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.stat:nth-child(4){border-left:0}}
+@media(max-width:960px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+.links.open{display:flex}.links a{display:block;padding:12px 0;font-size:15px}
+.menu{display:block}.nav>.btn{display:none}
+.hero,.why,.contact,.prod,.about{grid-template-columns:minmax(0,1fr)}
+.ind,.indep{grid-template-columns:minmax(0,1fr)}
+.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){
+.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(n){border-left:0}.stat:last-child{grid-column:1/-1}
+.grid3,.steps,.checks,.capg,form,.dir{grid-template-columns:minmax(0,1fr)}
+.icard ul.cap{columns:1}
+#q{margin-left:0;width:100%}
+.preview{width:58%;right:-4px}.chip.a{right:0}.chip.b{left:-4px}
+pre.code{font-size:12px}.foot{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top"><b>RS</b>RIMON SIKDER</a>
+    <ul class="links" id="links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#independent">Independent</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn solid" href="#contact">Discuss a project</a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
+  </nav>
+</header>
+
+<main id="top">
+<!-- 1. Hero -->
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">INDEPENDENT WEB &amp; DIGITAL SOLUTIONS SPECIALIST</p>
+      <h1>Websites and digital solutions built around your business.</h1>
+      <p class="lead">I'm Noor Sikder Rimon, an independent digital professional based in Bangladesh. Since 2020, I have worked on commercial website projects across multiple industries, combining business understanding, technical implementation and ongoing project support.</p>
+      <p class="lead">I help businesses establish, improve and manage their digital presence through websites, e-commerce platforms and practical digital solutions.</p>
+      <p class="avail"><i></i>Available for independent projects in Bangladesh and internationally.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work">Explore my work →</a>
+        <a class="btn ghost" href="#contact">Discuss a project</a>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="editor">
+        <div class="bar"><i></i><i></i><i></i><span>project-plan.js</span></div>
+<pre class="code"><span class="c">// Every project starts with the business</span>
+<span class="k">const</span> project = {
+  business:  <span class="s">'understood first'</span>,
+  goals:     [<span class="s">'clarity'</span>, <span class="s">'trust'</span>, <span class="s">'growth'</span>],
+  platform:  <span class="s">'chosen to fit the need'</span>,
+  launch:    <span class="s">'tested on every screen'</span>,
+  support:   <span class="s">'ongoing'</span>,
+};
+
+<span class="f">deliver</span>(project);<span class="caret"></span>
+</pre>
+      </div>
+      <div class="preview">
+        <div class="bar"><i></i><i></i><i></i></div>
+        <img src="img/t/PB-01.jpg" alt="">
+      </div>
+      <div class="chip a"><strong>2020</strong>Working<br>professionally since</div>
+      <div class="chip b"><i>✓</i>CSE graduate, 2023</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Credibility -->
+<section class="stats" aria-label="Credibility indicators">
+  <div class="wrap">
+    <div class="stat"><strong>Since 2020</strong><span>Professional experience</span></div>
+    <div class="stat"><strong>CSE</strong><span>Computer Science and Engineering graduate</span></div>
+    <div class="stat"><strong>2023</strong><span>Graduation year</span></div>
+    <div class="stat"><strong>International</strong><span>Cross-border business collaboration</span></div>
+    <div class="stat"><strong>Multi-industry</strong><span>Diverse commercial project experience</span></div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap why">
+    <div>
+      <p class="kicker">PROFESSIONAL EXPERIENCE</p>
+      <h2>Practical experience across real businesses.</h2>
+      <p class="lead">My professional journey began in 2020 and developed through a long-term international collaboration supporting business initiatives across different industries.</p>
+      <p class="lead">Working across different business models has taught me to understand the requirements behind a project rather than simply focus on its appearance.</p>
+    </div>
+    <div class="resp">
+      <h3>My responsibilities have included</h3>
+      <ul class="checks">
+        <li>Website implementation</li>
+        <li>WordPress customization</li>
+        <li>E-commerce development</li>
+        <li>Content organization</li>
+        <li>Website maintenance</li>
+        <li>Technical coordination</li>
+        <li>Digital project delivery</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Featured work by industry -->
+<section class="band alt" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker">SELECTED COMMERCIAL EXPERIENCE</p>
+        <h2>Different industries. Different requirements.</h2>
+      </div>
+      <div>
+        <p class="lead">My commercial experience spans a range of business sectors, each with its own audience, operational requirements and digital challenges. The following selected work represents website implementation, customization, technical management and digital solutions delivered through professional engagements.</p>
+        <p class="note"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Selected work is anonymized for business privacy.</p>
+      </div>
+    </div>
+    <div class="ind" id="ind"></div>
+  </div>
+</section>
+
+<!-- 4. Project directory -->
+<section class="band" id="directory">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">PROJECT DIRECTORY</p><h2>Commercial work by industry</h2></div>
+      <p class="lead">Every commercial project, grouped by industry and anonymized for business privacy. Archived projects belong to businesses that are no longer operating.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects">
+      <input id="q" type="search" placeholder="Search projects" aria-label="Search projects">
+    </div>
+    <div class="dir" id="dir"></div>
+    <p class="cnt" id="cnt" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- 5. Digital products -->
+<section class="band alt" id="products">
+  <div class="wrap">
+    <p class="kicker">DIGITAL PRODUCTS</p>
+    <h2>Beyond conventional websites.</h2>
+    <p class="lead" style="margin-bottom:44px">My work also extends into custom digital solutions, application interfaces and external service integrations, approaching software projects through business requirements and structured implementation.</p>
+    <div class="prod">
+      <div class="txt">
+        <span class="cls">Commercial application · Healthcare technology</span>
+        <h3>Intelligent Smile Visualization</h3>
+        <p>An image-based smile visualization application developed through an international commercial engagement. The application allows users to upload an image and generate an aesthetic smile visualization through an integrated image-processing workflow.</p>
+        <h4>My contribution</h4>
+        <ul class="checks">
+          <li>Application requirements and workflow planning</li>
+          <li>Interface implementation</li>
+          <li>OpenAI API integration</li>
+          <li>Image upload and visualization workflow</li>
+          <li>Deployment coordination</li>
+        </ul>
+        <h4>Technology context</h4>
+        <ul class="tags"><li>Web application</li><li>API integration</li><li>VPS deployment</li></ul>
+        <p class="fine">Visualizations are illustrative aesthetic previews. They do not predict clinical treatment outcomes.</p>
+      </div>
+      <div class="flow" aria-label="How the application works">
+        <div class="bar"><i></i><i></i><i></i><span>How it works</span></div>
+        <ol class="steps3">
+          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></span><div><b>Upload a photo</b><span>The user uploads a smile image through a simple web interface.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span><div><b>Image processing</b><span>The image is sent through an integrated workflow using the OpenAI API.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 14c1.5 2 3 3 5 3s3.5-1 5-3"/><path d="M8 10h.01M16 10h.01"/></svg></span><div><b>Smile visualization</b><span>The user sees an aesthetic visualization of a new smile.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Services -->
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">SERVICES</p><h2>How I can help your business.</h2></div>
+      <p class="lead">I provide practical digital solutions shaped around business requirements, from establishing an online presence to improving existing websites and implementing carefully scoped custom functionality.</p>
+    </div>
+    <div class="grid3">
+      <article class="card"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg><h3>Business website development</h3><p>Professional websites for businesses, organizations and service providers, with an emphasis on clear communication, responsive layouts and business objectives.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.5 12h11l2-8H6.2"/></svg><h3>E-commerce solutions</h3><p>Online storefront implementation, product catalogs, WooCommerce configuration and commerce-oriented website customization.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg><h3>Custom web experiences</h3><p>Tailored websites, landing pages, creative interfaces and interactive digital experiences designed around specific project requirements.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><h3>Digital product implementation</h3><p>Carefully scoped web applications, application interfaces, external API integrations and practical digital workflows.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><h3>Website management and maintenance</h3><p>Website updates, content changes, troubleshooting, technical maintenance and ongoing improvements.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M9 4h6M9 4a2 2 0 0 0-2 2v0h10v0a2 2 0 0 0-2-2M5 6h14v14H5z"/><path d="M9 12l2 2 4-4"/></svg><h3>Technical planning and coordination</h3><p>Business requirement analysis, project structure, functionality planning, hosting coordination and implementation management.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Independent work -->
+<section class="band alt" id="independent">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">INDEPENDENT WORK</p><h2>Creative explorations and self-directed projects.</h2></div>
+      <div>
+        <p class="lead">Alongside my commercial work, I develop independent projects to explore new approaches to web experiences, visual storytelling, interaction design and digital commerce.</p>
+        <p class="lead" style="margin-top:12px">These projects let me experiment with different business concepts, technologies and creative directions beyond the requirements of client engagements. They are self-directed concepts, not client work.</p>
+      </div>
+    </div>
+    <div class="indep" id="indep"></div>
+  </div>
+</section>
+
+<!-- 8. Technical capabilities -->
+<section class="band" id="capabilities">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">TECHNICAL CAPABILITIES</p><h2>Tools chosen to fit the project.</h2></div>
+      <p class="lead">The platforms and technologies I use in commercial and independent work, selected according to what each project needs.</p>
+    </div>
+    <div class="capg">
+      <div><h3>Platforms</h3><ul><li>WordPress</li><li>WooCommerce</li><li>Learning management systems</li><li>Theme customization</li></ul></div>
+      <div><h3>Front-end</h3><ul><li>HTML and CSS</li><li>JavaScript</li><li>Responsive layouts</li><li>Interactive and 3D web experiences</li></ul></div>
+      <div><h3>Integrations</h3><ul><li>External API integration</li><li>OpenAI API</li><li>Online store and checkout setup</li><li>Image upload workflows</li></ul></div>
+      <div><h3>Delivery</h3><ul><li>Requirement analysis</li><li>Hosting and domain coordination</li><li>Deployment coordination</li><li>Maintenance and troubleshooting</li></ul></div>
+    </div>
+    <div class="logos">
+      <div><i class="devicon-wordpress-plain"></i>WordPress</div>
+      <div><i class="devicon-woocommerce-plain"></i>WooCommerce</div>
+      <div><i class="devicon-html5-plain"></i>HTML</div>
+      <div><i class="devicon-css3-plain"></i>CSS</div>
+      <div><i class="devicon-javascript-plain"></i>JavaScript</div>
+      <div><i class="devicon-php-plain"></i>PHP</div>
+      <div><i class="devicon-threejs-original"></i>Three.js</div>
+      <div><i class="devicon-github-original"></i>GitHub</div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. About -->
+<section class="band alt" id="about">
+  <div class="wrap about">
+    <div>
+      <p class="kicker">ABOUT ME</p>
+      <h2>Business understanding first, technology second.</h2>
+      <p class="lead">I'm Noor Sikder Rimon, an independent digital professional based in Bangladesh with a Bachelor's degree in Computer Science and Engineering.</p>
+      <p class="lead">I work with businesses to plan, implement and manage websites, e-commerce platforms and practical digital solutions. My strength is understanding what a business needs, adapting to its industry and supporting the project throughout its lifecycle.</p>
+      <p class="lead">I work with Bangladeshi and international businesses, alongside a long-term international business collaboration.</p>
+    </div>
+    <ol class="tl" aria-label="Professional journey">
+      <li><b>2020</b><h3>Professional work begins</h3><p>Started working on commercial website projects.</p></li>
+      <li><b>2020 onwards</b><h3>Long-term international collaboration</h3><p>Supporting business initiatives across healthcare, e-commerce, trade, education, finance, logistics and media.</p></li>
+      <li><b>2023</b><h3>Computer Science and Engineering graduate</h3><p>Completed a Bachelor's degree in CSE.</p></li>
+      <li><b>Today</b><h3>Independent specialist</h3><p>Taking on independent projects in Bangladesh and internationally, and developing digital products and creative work.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 10. Process -->
+<section class="band" id="process">
+  <div class="wrap">
+    <p class="kicker">PROCESS</p>
+    <h2>How a project runs</h2>
+    <ol class="steps">
+      <li><h3>Understand</h3><p>We talk through your business, audience and goals, and agree what the project needs to achieve.</p></li>
+      <li><h3>Plan</h3><p>I define the structure, features and platform, with a clear scope and timeline.</p></li>
+      <li><h3>Build and review</h3><p>I implement the project on a private copy, so you can review progress before anything goes live.</p></li>
+      <li><h3>Launch and support</h3><p>I launch the site, hand over access and stay available for updates and improvements.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 11. Contact -->
+<section class="band alt" id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">CONTACT</p>
+      <h2>Have a project in mind?</h2>
+      <p class="lead">Tell me about your business and what you need. I'll reply with ideas, a scope and a clear next step.</p>
+      <div class="info">
+        <a href="mailto:rimon.devop@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p><strong>Email</strong><span>rimon.devop@gmail.com</span></p></a>
+        <a href="https://wa.me/message/OX3S7EWRU7KLK1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z"/></svg><p><strong>WhatsApp Business</strong><span>+880 1714-239280</span></p></a>
+        <a href="https://www.linkedin.com/in/sikder-personal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><p><strong>LinkedIn</strong><span>linkedin.com/in/sikder-personal</span></p></a>
+        <a href="https://github.com/rimon-devop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.5 2.5 5.5 2.8 5.5 2.8a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.2c0 4.6 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V21"/></svg><p><strong>GitHub</strong><span>github.com/rimon-devop</span></p></a>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><p><strong>Location</strong><span>Bangladesh, working with businesses locally and internationally</span></p></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <h3>Send me a message</h3>
+      <label for="f-name">Your name<input id="f-name" name="name" required autocomplete="name"></label>
+      <label for="f-email">Email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+      <label class="full" for="f-type">What do you need?
+        <select id="f-type" name="type">
+          <option>Business website</option>
+          <option>E-commerce solution</option>
+          <option>Custom web experience</option>
+          <option>Digital product or integration</option>
+          <option>Website management or maintenance</option>
+          <option>Technical planning</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label class="full" for="f-brief">Project details<textarea id="f-brief" name="brief" placeholder="Your business, goals, timeline and budget" required></textarea></label>
+      <button class="btn wab" type="submit" value="wa">Send on WhatsApp</button>
+      <button class="btn ghost" type="submit" value="mail">Send by email</button>
+      <p id="msg" role="status"></p>
+      <div id="out"><pre id="otext"></pre><p id="olinks" style="margin:0 0 12px;font-size:14px"></p><button class="btn ghost" type="button" id="cp">Copy message</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#top"><b>RS</b>RIMON SIKDER</a>
+      <p>Web &amp; Digital Solutions Specialist. Websites, e-commerce platforms and practical digital solutions for businesses in Bangladesh and internationally.</p>
+      <a class="btn solid" href="#contact" style="margin-top:20px">Discuss a project</a>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="#work">Commercial work</a></li><li><a href="#products">Digital products</a></li><li><a href="#services">Services</a></li><li><a href="#independent">Independent work</a></li><li><a href="#about">About</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="mailto:rimon.devop@gmail.com">rimon.devop@gmail.com</a></li><li><a href="https://wa.me/message/OX3S7EWRU7KLK1" target="_blank" rel="noopener">WhatsApp Business</a></li><li><a href="https://www.linkedin.com/in/sikder-personal" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/rimon-devop" target="_blank" rel="noopener">GitHub</a></li></ul></div>
+  </div>
+  <div class="copy"><span>© <span id="yr">2026</span> Noor Sikder Rimon. All rights reserved.</span><span>Commercial work is shown anonymized for business privacy.</span></div>
+</footer>
+
+<div class="wapop" id="wapop" role="dialog" aria-label="Chat on WhatsApp">
+  <div class="hd"><b>Chat on WhatsApp</b><button type="button" id="waclose" aria-label="Close chat">×</button></div>
+  <p class="bub">Hi, I'm Rimon. Tell me about your business or project and I'll get back to you on WhatsApp.</p>
+  <a class="btn go" href="https://wa.me/message/OX3S7EWRU7KLK1" target="_blank" rel="noopener">Start chat</a>
+</div>
+<button class="wa" id="wa" type="button" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="wapop">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-3.3-1.1-5.4-4.3-5.6-4.5-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>
+</button>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+  // Industries: featured commercial experience
+  const IND = [
+    {k:"health", f:"Healthcare", h:"Healthcare & Dental", t:"Digital platforms for healthcare businesses", img:"PB-01",
+     p:"Website implementation and ongoing technical support for international dental clinics, laboratories, franchise initiatives and dental tourism businesses. The work involved adapting website structures, organizing service information, managing content and supporting the digital presence of different healthcare business models.",
+     cap:["Clinic and laboratory websites","Service and treatment information","Multi-business website management","Theme customization and content implementation","Website maintenance and updates"],
+     tags:["Healthcare","WordPress","Website Management"]},
+    {k:"shop", f:"E-commerce", h:"E-commerce & Retail", t:"Digital commerce for diverse business models", img:"PB-11",
+     p:"E-commerce website implementation for businesses operating in sports retail, fashion, cosmetics and multi-level marketing. Projects involved configuring online storefronts, organizing products and categories, adapting WordPress themes and implementing commerce structures according to business requirements.",
+     cap:["WooCommerce storefront implementation","Product catalogs and category organization","Shopping and checkout configuration","Retail-oriented website customization","Commerce website maintenance"],
+     tags:["E-commerce","WooCommerce","Retail"]},
+    {k:"trade", f:"Wholesale & Trade", h:"International Trade & Wholesale", t:"Websites for international trade and sourcing", img:"PB-17",
+     p:"Digital business websites developed for wholesale, product sourcing and international trade initiatives. The emphasis was on organizing product and business information, presenting sourcing services and adapting website structures to commercial requirements.",
+     cap:["Wholesale business websites","Product sourcing presentations","Product catalogs","Business information architecture","Commercial website implementation"],
+     tags:["Wholesale","B2B","International Trade"]},
+    {k:"edu", f:"Education", h:"Education & Training", t:"Digital learning and professional education", img:"PB-08",
+     p:"Website projects supporting online learning, professional academies and vocational training initiatives. The work included learning management system implementation, educational content organization and website customization for different training requirements.",
+     cap:["Learning management system implementation","Educational websites","Course information and organization","Professional academy presentations","Vocational training websites"],
+     tags:["Education","LMS","Training"]},
+    {k:"fin", f:"Finance & Corporate", h:"Finance & Corporate Services", t:"Professional websites for finance and business services", img:"PB-21",
+     p:"Corporate website projects for financial businesses, company formation services and other professional business initiatives. These projects focused on structured business information, service presentation, content implementation and a professional digital presence.",
+     cap:["Corporate website development","Business service presentation","Financial website implementation","Content organization","Multi-domain website experience"],
+     tags:["Corporate","Finance","Professional Services"]},
+    {k:"log", f:"Logistics", h:"Logistics & Delivery", t:"Digital presence for logistics businesses", img:"PB-22",
+     p:"Website implementation for a delivery and logistics business, with emphasis on communicating services, organizing business information and establishing a professional online presence.",
+     cap:["Logistics business websites","Service-oriented website structures","Business content presentation","Website customization"],
+     tags:["Logistics","Business Websites","Delivery"]},
+    {k:"media", f:"Media", h:"Media & Publishing", t:"Websites for media, publishing and creative businesses", img:"PB-24",
+     p:"Professional website experience across publishing, video production, casting and media-related businesses. The work has included website implementation, content organization, technical maintenance and troubleshooting an existing news website.",
+     cap:["News and publishing websites","Media business presentations","Video production websites","Casting agency websites","Website troubleshooting and recovery"],
+     tags:["Media","Publishing","Website Recovery"]},
+    {k:"agency", f:"Agencies", h:"Agencies & Professional Services", t:"Digital platforms for service-oriented businesses", img:"PB-23",
+     p:"Website implementation for agencies and professional service businesses, adapting content, website structures and presentation to their business requirements.",
+     cap:["Agency websites","Professional service presentations","Website customization","Business content organization","Technical project coordination"],
+     tags:["Agencies","Business Services","Web Development"]}
+  ];
+  document.getElementById("ind").innerHTML = IND.map((x, i) => `
+    <article class="icard">
+      <div class="shot"><div class="bar"><i></i><i></i><i></i><span>${esc(x.h)}</span></div><img src="img/b/${x.img}.jpg" alt="" loading="lazy"></div>
+      <div class="body">
+        <span class="no">Industry ${String(i + 1).padStart(2, "0")}: ${esc(x.h)}</span>
+        <h3>${esc(x.t)}</h3>
+        <p>${esc(x.p)}</p>
+        <ul class="cap">${x.cap.map(c => `<li>${esc(c)}</li>`).join("")}</ul>
+        <ul class="tags">${x.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+      </div>
+    </article>`).join("");
+
+  // Commercial project directory: anonymized, deduplicated (one entry per business; related domains merged)
+  // st: "archived" = business no longer operating; "recovery" = repair work, not an original build
+  const PROJ = [
+    {t:"Dental Clinic Website", k:"health", d:"Clinic website and ongoing updates", img:"PB-01"},
+    {t:"Dental Franchise Platform", k:"health", d:"Franchise website with a laboratory section", img:"PB-02"},
+    {t:"Dental Laboratory Platform", k:"health", d:"Laboratory website", img:"PB-04"},
+    {t:"Dental Practice Website", k:"health", d:"Practice website", img:"PB-05"},
+    {t:"Dental Tourism Website", k:"health", d:"Treatment-abroad information website", img:"PB-06"},
+    {t:"Professional Training Platform", k:"edu", d:"Learning management system", img:"PB-08"},
+    {t:"Dental Implant Academy Website", k:"edu", d:"Professional academy presentation", img:"PB-07"},
+    {t:"Vocational Training Website", k:"edu", d:"Hairdressing course website", img:"PB-09"},
+    {t:"MLM Commerce Website", k:"shop", d:"Multi-level marketing store", img:"PB-10", st:"archived"},
+    {t:"Sports E-commerce Store", k:"shop", d:"WooCommerce storefront", img:"PB-11"},
+    {t:"Online Retail Store", k:"shop", d:"E-commerce website", img:"PB-12"},
+    {t:"Cosmetics E-commerce Website", k:"shop", d:"Beauty products store", img:"PB-13"},
+    {t:"Fashion Brand Website", k:"shop", d:"Fashion website", img:"PB-14"},
+    {t:"International Wholesale Website", k:"trade", d:"Wholesale catalog website", img:"PB-17", st:"archived"},
+    {t:"Product Sourcing Website", k:"trade", d:"Sourcing service, presented on two domains", img:"PB-15"},
+    {t:"Finance and Technology Website", k:"fin", d:"Corporate website with a sector microsite", img:"PB-19", st:"archived"},
+    {t:"Corporate Services Website", k:"fin", d:"Company formation services, one brand on two domains", img:"PB-21"},
+    {t:"Logistics Business Website", k:"log", d:"Delivery service website", img:"PB-22", st:"archived"},
+    {t:"Media Production Website", k:"media", d:"Video production company website", img:"PB-24"},
+    {t:"Casting Agency Website", k:"media", d:"Casting agency website", img:"PB-25"},
+    {t:"Online Portal Website", k:"media", d:"Content portal", img:"PB-27"},
+    {t:"News Website Recovery", k:"media", d:"Troubleshooting and recovery of an existing news website", img:"PB-28", st:"recovery"},
+    {t:"International Agency Website", k:"agency", d:"Agency website", img:"PB-23"}
+  ];
+  const label = Object.fromEntries(IND.map(x => [x.k, x.f]));
+  const cats = [["all","All commercial work"], ...IND.map(x => [x.k, x.f]), ["archived","Archived work"]];
+  const match = (p, k) => k === "all" || (k === "archived" ? p.st === "archived" : p.k === k);
+  const filters = document.getElementById("filters"), q = document.getElementById("q");
+  q.insertAdjacentHTML("beforebegin", cats.map(([k, l]) => `<button class="fbtn" type="button" data-k="${k}" aria-pressed="${k === "all"}">${esc(l)}<b>${PROJ.filter(p => match(p, k)).length}</b></button>`).join(""));
+  let cur = "all";
+  const render = () => {
+    const term = q.value.trim().toLowerCase();
+    const list = PROJ.filter(p => match(p, cur) && (!term || (p.t + " " + p.d + " " + label[p.k]).toLowerCase().includes(term)));
+    document.getElementById("dir").innerHTML = list.length ? list.map(p => `
+      <article class="dcard"><img src="img/t/${p.img}.jpg" alt="" loading="lazy"><div class="tx"><strong>${esc(p.t)}</strong><small>${esc(label[p.k])} · ${esc(p.d)}</small>${p.st === "archived" ? `<span class="badge ar">Archived</span>` : p.st === "recovery" ? `<span class="badge rc">Repair and recovery</span>` : ""}</div></article>`).join("")
+      : `<p class="none">No project matches “${esc(q.value)}”. Try an industry, such as “dental” or “store”.</p>`;
+    const n = list.length;
+    document.getElementById("cnt").textContent = `Showing ${n} ${n === 1 ? "project" : "projects"}.`;
+  };
+  filters.addEventListener("click", e => { const b = e.target.closest(".fbtn"); if (!b) return; cur = b.dataset.k; filters.querySelectorAll(".fbtn").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); });
+  q.addEventListener("input", render);
+  render();
+
+  // Independent projects (self-directed, not client work)
+  const INDEP = [
+    {n:"NOÉR Beauty", c:"Independent creative concept", img:"noer", u:"https://rimon-devop.github.io/NOER-Beauty/",
+     p:"A fictional luxury beauty brand experience exploring cinematic product presentation, editorial storytelling and immersive website interactions.",
+     h:["Cinematic visual presentation","Scroll-led storytelling","Responsive creative experience"]},
+    {n:"Nacre", c:"Independent interactive concept", img:"nacre", u:"https://rimon-devop.github.io/Nacre/",
+     p:"A creative digital studio concept exploring real-time three-dimensional visuals, interactive experiences and contemporary web presentation.",
+     h:["Interactive 3D pearl","Creative studio presentation","Experimental web interaction"]},
+    {n:"THARI", c:"Independent e-commerce concept", img:"thari", u:"https://rimon-devop.github.io/Aesthetic-Sharee-Shop/",
+     p:"A premium silk saree storefront concept exploring fashion presentation, product discovery and editorial digital commerce.",
+     h:["Fashion-oriented visual identity","Interactive product presentation","Creative shopping experience"]},
+    {n:"Nexora", c:"Independent agency concept", img:"nexora", u:"https://rimon-devop.github.io/Nexora/",
+     p:"A contemporary digital agency website exploring professional service presentation, creative direction and structured project storytelling.",
+     h:["Agency website architecture","Multi-disciplinary service presentation","Creative project showcase"]},
+    {n:"ShopShuru", c:"Independent business concept", img:"shopshuru", u:"https://rimon-devop.github.io/demobizshop/",
+     p:"A Bangla-first website concept for an online shop setup service aimed at new sellers in Bangladesh, with an English toggle and working shop demos.",
+     h:["Bangla and English content","Five niche shop demos","Order enquiries through WhatsApp"]}
+  ];
+  document.getElementById("indep").innerHTML = INDEP.map(x => `
+    <article class="pcard">
+      <img src="img/i/${x.img}.jpg" alt="${esc(x.n)} home page" loading="lazy">
+      <div class="body">
+        <span class="cl">${esc(x.c)}</span>
+        <h3>${esc(x.n)}</h3>
+        <p>${esc(x.p)}</p>
+        <ul class="tags">${x.h.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+        <a class="btn ghost go" href="${esc(x.u)}" target="_blank" rel="noopener">View live project ↗</a>
+      </div>
+    </article>`).join("");
+
+  // Menu
+  const menu = document.getElementById("menu"), links = document.getElementById("links");
+  menu.addEventListener("click", () => { const open = links.classList.toggle("open"); menu.setAttribute("aria-expanded", open); });
+  links.addEventListener("click", e => { if (e.target.tagName === "A") { links.classList.remove("open"); menu.setAttribute("aria-expanded", false); } });
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  // WhatsApp chat button
+  const wa = document.getElementById("wa"), pop = document.getElementById("wapop");
+  const toggle = on => { pop.classList.toggle("open", on); wa.setAttribute("aria-expanded", on); };
+  wa.addEventListener("click", () => toggle(!pop.classList.contains("open")));
+  document.getElementById("waclose").addEventListener("click", () => toggle(false));
+
+  // Contact form: opens WhatsApp or email with the message written
+  const WA_NUMBER = "8801714239280", EMAIL = "rimon.devop@gmail.com";
+  const form = document.getElementById("form"), msg = document.getElementById("msg");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const via = e.submitter && e.submitter.value === "mail" ? "mail" : "wa";
+    const d = new FormData(form);
+    if (!d.get("name") || !/^\S+@\S+\.\S+$/.test(d.get("email") || "") || !d.get("brief")) {
+      msg.style.color = "#ff8f8f";
+      msg.textContent = "Add your name, a valid email and a few project details.";
+      return;
+    }
+    const text = `Hi Rimon, I'd like to discuss a project.\n\nName: ${d.get("name")}\nEmail: ${d.get("email")}\nNeed: ${d.get("type")}\n\n${d.get("brief")}`;
+    const href = via === "wa" ? `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`
+                              : `mailto:${EMAIL}?subject=${encodeURIComponent("Project enquiry: " + d.get("type"))}&body=${encodeURIComponent(text)}`;
+    msg.style.color = "";
+    msg.textContent = via === "wa" ? "Opening WhatsApp with your message…" : "Opening your email app with your message…";
+    document.getElementById("otext").textContent = text;
+    document.getElementById("out").style.display = "block";
+    const links2 = document.getElementById("olinks"); links2.textContent = "";
+    const a = document.createElement("a"); a.href = href; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = via === "wa" ? "WhatsApp didn't open? Tap here." : `Email didn't open? Write to ${EMAIL}.`;
+    links2.appendChild(a);
+    const go = a.cloneNode(); document.body.appendChild(go); go.click(); go.remove();
+  });
+  document.getElementById("cp").addEventListener("click", async e => {
+    try { await navigator.clipboard.writeText(document.getElementById("otext").textContent); e.target.textContent = "Copied"; }
+    catch (_) { e.target.textContent = "Select the text above to copy"; }
+  });
+}
+</script>
+</body>
+</html>
