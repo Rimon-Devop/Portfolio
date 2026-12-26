@@ -156,7 +156,7 @@ pre.code{margin:0;padding:18px 20px 26px;font:13.5px/1.75 'JetBrains Mono',monos
 .pcard .cl{font-size:13px;color:var(--acc2)}
 .pcard h3{font-size:24px}
 .pcard p{color:var(--mute);font-size:15px}
-.pcard .go{margin-top:auto;align-self:flex-start}
+.pcard .go{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
 @media(min-width:961px){.indep .pcard:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.indep .pcard:last-child:nth-child(odd) img{width:50%;border-bottom:0;border-right:1px solid var(--line)}}
 /* capabilities */
 .capg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
@@ -652,6 +652,9 @@ pre.code{font-size:12px}.foot{grid-template-columns:minmax(0,1fr)}}
 
   // Independent projects (self-directed, not client work)
   const INDEP = [
+    {n:"AXIS Commerce", c:"Independent full-stack concept", img:"axis", u:"https://axis-commerce.onrender.com/", s:"https://github.com/Rimon-Devop/AXIS-Commerce",
+     p:"A back office for shops that sell in more than one place, with a working demo shop, orders, stock, returns, sales reports and tracking. All data is invented. The free server sleeps when unused, so the first visit can take about a minute.",
+     h:["MongoDB, Express, React, Node.js","TypeScript","Private demo for each visitor"]},
     {n:"Maison Ember", c:"Independent restaurant platform concept", img:"maison-ember", u:"https://rimon-devop.github.io/Maison-Ember/",
      p:"A platform for a fictional restaurant with three locations. The public website is live. Bookings, till, kitchen, stock and reports are built and tested, and shown in two short films.",
      h:["Next.js and TypeScript","PostgreSQL with staff roles","English with a Dutch draft"]},
@@ -682,7 +685,10 @@ pre.code{font-size:12px}.foot{grid-template-columns:minmax(0,1fr)}}
         <h3>${esc(x.n)}</h3>
         <p>${esc(x.p)}</p>
         <ul class="tags">${x.h.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-        <a class="btn ghost go" href="${esc(x.u)}" target="_blank" rel="noopener">View live project ↗</a>
+        <div class="go">
+          <a class="btn ghost" href="${esc(x.u)}" target="_blank" rel="noopener">View live project ↗</a>
+          ${x.s ? `<a class="btn ghost" href="${esc(x.s)}" target="_blank" rel="noopener">View code ↗</a>` : ""}
+        </div>
       </div>
     </article>`).join("");
 
